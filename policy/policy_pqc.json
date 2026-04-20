@@ -1,0 +1,10 @@
+{
+  "pqc_kem": "falcon512",
+  "classical_kex": "rsa",
+  "symmetric": {
+    "algorithm": "AES-256-GCM",
+    "key_len": 32,
+    "nonce_len": 12
+  }
+}
+
